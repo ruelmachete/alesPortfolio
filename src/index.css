@@ -1,0 +1,24 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Additional custom styles from the original HTML */
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #FFFFFF;
+    color: #1A1A1A;
+    scroll-behavior: smooth;
+}
+h1, h2, h3 {
+    font-family: 'Playfair Display', 'serif';
+    font-weight: 700;
+}
+.text-justify-custom {
+    text-align: justify;
+    text-justify: inter-word;
+}
+.font-dancing-script {
+    font-family: 'Dancing Script', cursive;
+    font-weight: 700;
+}
